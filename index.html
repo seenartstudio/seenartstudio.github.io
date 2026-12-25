@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sina Khani | Motion designer and AI video artist</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://seenartstudio.github.io/">
+<meta property="og:title" content="Sina Khani, motion designer and AI video artist">
+<meta property="og:description" content="Films for architecture and construction, interviews and documentary, and AI and advertising animation.">
+<meta property="og:image" content="https://seenartstudio.github.io/img/ecolodge.jpg"><meta property="og:url" content="https://seenartstudio.github.io/"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Films for architecture and construction, interviews and documentary, and AI and advertising animation.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0f10;--panel:#141b1c;--ink:#f1f3ee;--soft:#b3bdb5;--sage:#a5bb9e;--dark:#0b0f10}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,52px)}h3{font-size:30px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.tag{display:inline-block;background:var(--sage);color:var(--dark);padding:.04em .22em .08em}
+header{position:relative;min-height:min(88vh,820px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:url(img/ecolodge.jpg) center/cover}
+header>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0f1099,#0b0f1000 30%,#0b0f1000 45%,#0b0f10e6)}
+nav,.lead{position:relative;z-index:1;padding:20px max(5vw,16px)}
+nav{display:flex;gap:4px 22px;flex-wrap:wrap;font-weight:600}
+nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto}
+.lead{padding-bottom:clamp(28px,5vw,64px)}
+h1{font-size:clamp(52px,10vw,112px)}
+.lead p{font-size:clamp(18px,2.2vw,23px);line-height:1.4;margin:16px 0 22px;max-width:34em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ink);color:var(--dark);font-weight:600;text-decoration:none;border:0;font-size:17px;font-family:inherit;cursor:pointer}
+.btn:hover{background:var(--sage)}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.head{display:grid;gap:12px;margin-bottom:32px}.head p{color:var(--soft)}
+.work{display:grid;gap:18px 40px;margin-bottom:64px}.work:last-child{margin-bottom:0}
+video.v{display:block;width:100%;background:#000;aspect-ratio:16/9;object-fit:contain}
+.info{display:grid;gap:10px;align-content:start}.role{color:var(--soft);font-size:15px}
+@media(min-width:900px){.work{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}.two .work{grid-template-columns:none;margin:0;align-content:start}}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{min-height:44px;padding:0 16px;border:1px solid var(--sage);background:none;color:var(--ink);font:600 16px Barlow,sans-serif;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--sage);color:var(--dark)}
+.sage{background:var(--sage);color:var(--dark)}.sage .role,.sage .head p{color:#26302a}
+.sage :focus-visible{outline-color:var(--dark)}
+.tall{display:grid;gap:36px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.tall video{aspect-ratio:9/16;object-fit:cover}.tall article{display:grid;gap:14px;align-content:start;max-width:420px}
+.side video.v{aspect-ratio:9/16;max-width:340px}@media(min-width:900px){.work.side{grid-template-columns:340px minmax(0,1fr);align-items:end}}
+@media(min-width:900px){.pair{display:grid;grid-template-columns:1fr 1fr;gap:40px}.pair .work{margin:0;gap:24px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.about{display:grid;gap:32px 64px}@media(min-width:900px){.about{grid-template-columns:3fr 2fr}}
+.about p{font-size:20px}.about p+p{margin-top:16px}
+dl{margin:0;display:grid;gap:16px}dt{font-weight:600;color:var(--sage)}dd{margin:0}
+footer{background:var(--panel)}footer h2{margin-bottom:12px}
+.mail{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:24px}
+.mail b{font-size:clamp(20px,4vw,28px);overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header>
+<video id="hero" muted loop playsinline autoplay preload="metadata" poster="img/ecolodge.jpg" src="video/ecolodge.mp4" aria-hidden="true" tabindex="-1"></video>
+<nav aria-label="Main"><a href="#top">Sina Khani</a><a href="#architecture">Architecture</a><a href="#construction">Construction</a><a href="#interviews">Interviews</a><a href="#ai">AI and ads</a><a href="#contact">Contact</a></nav>
+<div class="lead" id="top"><h1>Sina Khani</h1><p>Motion designer and AI video artist. I make architectural films, interviews and documentaries, and animated ads that people understand at a glance.</p><a class="btn" href="#reel">Watch the reel</a></div>
+</header>
+<main>
+<section class="band" id="reel"><div class="in"><div class="head"><h2>Showreel</h2><p>Architecture, construction and AI work in 78 seconds.</p></div>
+<video class="v" controls playsinline preload="none" poster="img/reel.jpg" src="video/showreel-short.mp4" aria-label="Showreel"></video></div></section>
+
+<section class="band" id="architecture" style="padding-top:0"><div class="in"><div class="head"><h2><span class="tag">Architecture</span></h2><p>Places shown before they are built. On these three projects I made the presentation, animation and renders, not the building design.</p></div>
+<article class="work"><video class="v" id="walk" controls playsinline preload="none" poster="img/walkway.jpg" src="video/walkway.mp4" aria-label="Hamedan Walkway"></video>
+<div class="info"><h3>Hamedan Walkway</h3><p>A city-centre walkway in Hamedan, Iran, with glass floor panels that reveal the level below. The first render-style film was rebuilt as a photoreal sunset scene.</p>
+<div class="pick" role="group" aria-label="Choose a version"><button id="final" aria-pressed="true">Final</button><button id="draft" aria-pressed="false">First version</button></div></div></article>
+<div class="two">
+<article class="work"><video class="v" controls playsinline preload="none" poster="img/ecolodge.jpg" src="video/ecolodge.mp4" aria-label="Ecolodge"></video><div class="info"><h3>Ecolodge</h3><p>Four shots move from the whole site to the garden at guest height. The layout reads first, the atmosphere second.</p></div></article>
+<article class="work"><video class="v" controls playsinline preload="none" poster="img/hotel.jpg" src="video/hotel.mp4" aria-label="Hotel proposal"></video><div class="info"><h3>Hotel proposal</h3><p>A client presentation that keeps the look of a hand-drawn sheet. The building is in full material, the street stays in line.</p></div></article>
+</div></div></section>
+
+<section class="band sage" id="construction"><div class="in"><div class="head"><h2>Construction</h2><p>Films for Tehran Pey Gostar, a geotechnical and construction company in Iran.</p></div>
+<article class="work"><video class="v" controls playsinline preload="none" poster="img/temporal.jpg" src="video/temporal.mp4" aria-label="Temporal Project"></video><div class="info"><h3>Temporal Project</h3><p>A one-minute teaser from a deep excavation in Shiraz. It opens on the night shift and builds to daylight aerials of the crane going up.</p></div></article>
+<article class="work"><video class="v" controls playsinline preload="none" poster="img/site-history.jpg" src="video/site-history.mp4" aria-label="25 Years From Above"></video><div class="info"><h3>25 Years From Above</h3><p>One site from 2001 to 2026, told with satellite images, a running year counter and a progress bar.</p><p class="role">On-screen labels are in Persian.</p></div></article>
+<div class="pair">
+<article class="work side"><video class="v" controls playsinline preload="none" poster="img/bokharest.jpg" src="video/bokharest.mp4" aria-label="Bokharest 8"></video><div class="info"><h3>Bokharest 8</h3><p>A vertical cinematic film about top-down construction, carried by light, steel and scale.</p></div></article>
+<article class="work side"><video class="v" controls playsinline preload="none" poster="img/night-pour.jpg" src="video/night-pour.mp4" aria-label="Night concrete pour"></video><div class="info"><h3>Night concrete pour</h3><p>A vertical reel of a crew pouring a floor slab after dark, lit by site lamps and cut close to the work.</p></div></article>
+</div>
+</div></section>
+
+<section class="band" id="interviews"><div class="in"><div class="head"><h2><span class="tag">Interviews and documentary</span></h2><p>Conversations, events and local history on film. The films are in Persian.</p></div>
+<article class="work"><video class="v" controls playsinline preload="none" poster="img/interviews.jpg" src="video/interviews.mp4" aria-label="Interviews"></video><div class="info"><h3>Interviews</h3><p>Short excerpts from six interviews with architects, academics and heritage officials, among them Reza Daneshmir, Seyed Mohammad Beheshti and Sadegh Zibakalam.</p><p class="role">Names and titles are in English.</p></div></article>
+<div class="two">
+<article class="work"><video class="v" controls playsinline preload="none" poster="img/artadokht.jpg" src="video/artadokht.mp4" aria-label="ArtaDokht"></video><div class="info"><h3>ArtaDokht</h3><p>A short documentary about a Parthian-era infant burial found in Hamedan, Iran. I made the AI images, the animation and the edit.</p></div></article>
+<article class="work"><video class="v" controls playsinline preload="none" poster="img/university.jpg" src="video/university.mp4" aria-label="Bu-Ali Sina University"></video><div class="info"><h3>Bu-Ali Sina University</h3><p>A teaser for an academic conference in Hamedan, cut from the day’s discussions and audience.</p></div></article>
+</div></div></section>
+
+<section class="band" id="ai" style="padding-top:0"><div class="in"><div class="head"><h2><span class="tag">AI and advertising animation</span></h2><p>Characters, presenters and ads, generated with AI and finished in the edit.</p></div><div class="tall">
+<article><video class="v" controls playsinline preload="none" poster="img/irannovin.jpg" src="video/irannovin.mp4" aria-label="Iran Novin"></video><h3>Iran Novin</h3><p>A 3D cartoon-style short about a rushed morning, made entirely with AI. Sample made at a client’s request.</p></article>
+<article><video class="v" controls playsinline preload="none" poster="img/seenart.jpg" src="video/seenart.mp4" aria-label="SeenArt teaser"></video><h3>SeenArt teaser</h3><p>An English brand teaser with an AI presenter who walks from a living room into a studio of floating screens.</p></article>
+<article><video class="v" controls playsinline preload="none" poster="img/clinic.jpg" src="video/clinic.mp4" aria-label="Beauty clinic presenter"></video><h3>Beauty clinic presenter</h3><p>An AI character with the client’s own look and voice introduces her clinic. In Persian.</p></article>
+<article><video class="v" controls playsinline preload="none" poster="img/remote-control.jpg" src="video/remote-control.mp4" aria-label="Remote control"></video><h3>Remote control</h3><p>A man with a game controller runs a full-size construction fleet. AI ad for Tehran Pey Gostar.</p></article>
+</div></div></section>
+
+<section class="band" id="about"><div class="in about"><div><h2 style="margin-bottom:20px">About</h2>
+<p>I hold a bachelor’s degree in architecture and have worked in filming and video editing since 2022. That mix lets me read a plan and decide what a viewer should see first.</p>
+<p>I now lead visual content at Tehran Pey Gostar, and I am a master’s student in Communication Studies (Culture and Media) at the University of Tehran.</p></div>
+<dl><div><dt>What I do</dt><dd>Architectural visualisation, interviews and documentary, video editing, motion graphics, AI video and animation</dd></div><div><dt>Tools</dt><dd>After Effects, Premiere Pro, Photoshop, 3ds Max, Lumion, Kling, Nano Banana</dd></div><div><dt>Languages</dt><dd>Persian, English</dd></div></dl></div></section>
+</main>
+<footer class="band" id="contact"><div class="in"><h2>Have a project in mind?</h2><p>Send the idea, script, footage or plans you have, and the date you need it.</p>
+<div class="mail"><b id="addr">studioseenart@gmail.com</b><button class="btn" id="copy">Copy email</button><a href="https://www.linkedin.com/in/sina7khani">LinkedIn</a></div></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),vids=[...document.querySelectorAll('video.v')],hero=$('hero');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){hero.autoplay=false;hero.pause()}
+for(const v of vids)v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause()));
+const show=n=>{const f=n==='final';$('final').setAttribute('aria-pressed',f);$('draft').setAttribute('aria-pressed',!f);
+const w=$('walk');w.poster=f?'img/walkway.jpg':'img/walkway-draft.jpg';w.src=f?'video/walkway.mp4':'video/walkway-draft.mp4';w.play().catch(()=>{})};
+$('final').onclick=()=>show('final');$('draft').onclick=()=>show('draft');
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('addr').textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren($('addr'));$('copy').textContent='Select and copy'}setTimeout(()=>$('copy').textContent='Copy email',2000)};
+}
+</script></body></html>
