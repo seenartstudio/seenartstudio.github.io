@@ -37,9 +37,6 @@ h1{font-size:clamp(52px,10vw,112px)}
 video.v{display:block;width:100%;background:#000;aspect-ratio:16/9;object-fit:contain}
 .info{display:grid;gap:10px;align-content:start}.role{color:var(--soft);font-size:15px}
 @media(min-width:900px){.work{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}.two .work{grid-template-columns:none;margin:0;align-content:start}}
-.pick{display:flex;flex-wrap:wrap;gap:8px}
-.pick button{min-height:44px;padding:0 16px;border:1px solid var(--sage);background:none;color:var(--ink);font:600 16px Barlow,sans-serif;cursor:pointer}
-.pick button[aria-pressed=true]{background:var(--sage);color:var(--dark)}
 .sage{background:var(--sage);color:var(--dark)}.sage .role,.sage .head p{color:#26302a}
 .sage :focus-visible{outline-color:var(--dark)}
 .tall{display:grid;gap:36px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
@@ -64,9 +61,8 @@ footer{background:var(--panel)}footer h2{margin-bottom:12px}
 <video class="v" controls playsinline preload="none" poster="img/reel.jpg" src="video/showreel-short.mp4" aria-label="Showreel"></video></div></section>
 
 <section class="band" id="architecture" style="padding-top:0"><div class="in"><div class="head"><h2><span class="tag">Architecture</span></h2><p>Places shown before they are built. On these three projects I made the presentation, animation and renders, not the building design.</p></div>
-<article class="work"><video class="v" id="walk" controls playsinline preload="none" poster="img/walkway.jpg" src="video/walkway.mp4" aria-label="Hamedan Walkway"></video>
-<div class="info"><h3>Hamedan Walkway</h3><p>A city-centre walkway in Hamedan, Iran, with glass floor panels that reveal the level below. The first render-style film was rebuilt as a photoreal sunset scene.</p>
-<div class="pick" role="group" aria-label="Choose a version"><button id="final" aria-pressed="true">Final</button><button id="draft" aria-pressed="false">First version</button></div></div></article>
+<article class="work"><video class="v" controls playsinline preload="none" poster="img/walkway-final.jpg" src="video/walkway-final.mp4" aria-label="Hamedan Walkway"></video>
+<div class="info"><h3>Hamedan Walkway</h3><p>A city-centre walkway in Hamedan, Iran, with glass floor panels that reveal the level below. A photoreal sunset film moves from eye level to the full site and straight down onto the glass.</p></div></article>
 <div class="two">
 <article class="work"><video class="v" controls playsinline preload="none" poster="img/ecolodge.jpg" src="video/ecolodge.mp4" aria-label="Ecolodge"></video><div class="info"><h3>Ecolodge</h3><p>Four shots move from the whole site to the garden at guest height. The layout reads first, the atmosphere second.</p></div></article>
 <article class="work"><video class="v" controls playsinline preload="none" poster="img/hotel.jpg" src="video/hotel.mp4" aria-label="Hotel proposal"></video><div class="info"><h3>Hotel proposal</h3><p>A client presentation that keeps the look of a hand-drawn sheet. The building is in full material, the street stays in line.</p></div></article>
@@ -98,7 +94,7 @@ footer{background:var(--panel)}footer h2{margin-bottom:12px}
 <section class="band" id="about"><div class="in about"><div><h2 style="margin-bottom:20px">About</h2>
 <p>I hold a bachelor’s degree in architecture and have worked in filming and video editing since 2022. That mix lets me read a plan and decide what a viewer should see first.</p>
 <p>I now lead visual content at Tehran Pey Gostar, and I am a master’s student in Communication Studies (Culture and Media) at the University of Tehran.</p></div>
-<dl><div><dt>What I do</dt><dd>Architectural visualisation, interviews and documentary, video editing, motion graphics, AI video and animation</dd></div><div><dt>Tools</dt><dd>After Effects, Premiere Pro, Photoshop, 3ds Max, Lumion, Kling, Nano Banana</dd></div><div><dt>Languages</dt><dd>Persian, English</dd></div></dl></div></section>
+<dl><div><dt>What I do</dt><dd>Architectural visualisation, interviews and documentary, video editing, motion graphics, AI video and animation</dd></div><div><dt>Tools</dt><dd>After Effects, Premiere Pro, Photoshop, Illustrator, 3ds Max, Lumion</dd></div><div><dt>AI tools</dt><dd>Claude, ChatGPT, Gemini and Nano Banana, Seedance, Kling, Veo, Runway, Leonardo</dd></div><div><dt>Languages</dt><dd>Persian, English</dd></div></dl></div></section>
 </main>
 <footer class="band" id="contact"><div class="in"><h2>Have a project in mind?</h2><p>Send the idea, script, footage or plans you have, and the date you need it.</p>
 <div class="mail"><b id="addr">studioseenart@gmail.com</b><button class="btn" id="copy">Copy email</button><a href="https://www.linkedin.com/in/sina7khani">LinkedIn</a></div></div></footer>
@@ -107,9 +103,6 @@ footer{background:var(--panel)}footer h2{margin-bottom:12px}
 const $=i=>document.getElementById(i),vids=[...document.querySelectorAll('video.v')],hero=$('hero');
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){hero.autoplay=false;hero.pause()}
 for(const v of vids)v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause()));
-const show=n=>{const f=n==='final';$('final').setAttribute('aria-pressed',f);$('draft').setAttribute('aria-pressed',!f);
-const w=$('walk');w.poster=f?'img/walkway.jpg':'img/walkway-draft.jpg';w.src=f?'video/walkway.mp4':'video/walkway-draft.mp4';w.play().catch(()=>{})};
-$('final').onclick=()=>show('final');$('draft').onclick=()=>show('draft');
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('addr').textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren($('addr'));$('copy').textContent='Select and copy'}setTimeout(()=>$('copy').textContent='Copy email',2000)};
 }
 </script></body></html>
