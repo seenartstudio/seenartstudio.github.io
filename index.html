@@ -49,12 +49,15 @@ dl{margin:0;display:grid;gap:16px}dt{font-weight:600;color:var(--sage)}dd{margin
 footer{background:var(--panel)}footer h2{margin-bottom:12px}
 .mail{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:24px}
 .mail b{font-size:clamp(20px,4vw,28px);overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.line{background:#0b0f1080;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.line:hover{color:var(--dark)}
+.pdf{display:grid;gap:28px 56px;align-items:center}.pdf img{display:block;width:100%;height:auto}.pdf .info{gap:18px}.sage .btn{background:var(--dark);color:var(--ink)}.sage .btn:hover{background:#26302a}
+@media(min-width:900px){.pdf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header>
 <video id="hero" muted loop playsinline autoplay preload="metadata" poster="img/ecolodge.jpg" src="video/ecolodge.mp4" aria-hidden="true" tabindex="-1"></video>
 <nav aria-label="Main"><a href="#top">Sina Khani</a><a href="#architecture">Architecture</a><a href="#construction">Construction</a><a href="#interviews">Interviews</a><a href="#ai">AI and ads</a><a href="#contact">Contact</a></nav>
-<div class="lead" id="top"><h1>Sina Khani</h1><p>Motion designer and AI video artist. I make architectural films, interviews and documentaries, and animated ads that people understand at a glance.</p><a class="btn" href="#reel">Watch the reel</a></div>
+<div class="lead" id="top"><h1>Sina Khani</h1><p>Motion designer and AI video artist. I make architectural films, interviews and documentaries, and animated ads that people understand at a glance.</p><div class="acts"><a class="btn" href="#reel">Watch the reel</a><a class="btn line" href="#pdf">Portfolio PDF</a></div></div>
 </header>
 <main>
 <section class="band" id="reel"><div class="in"><div class="head"><h2>Showreel</h2><p>Architecture, construction and AI work in 78 seconds.</p></div>
@@ -95,6 +98,8 @@ footer{background:var(--panel)}footer h2{margin-bottom:12px}
 <p>I hold a bachelor’s degree in architecture and have worked in filming and video editing since 2022. That mix lets me read a plan and decide what a viewer should see first.</p>
 <p>I now lead visual content at Tehran Pey Gostar, and I am a master’s student in Communication Studies (Culture and Media) at the University of Tehran.</p></div>
 <dl><div><dt>What I do</dt><dd>Architectural visualisation, interviews and documentary, video editing, motion graphics, AI video and animation</dd></div><div><dt>Tools</dt><dd>After Effects, Premiere Pro, Photoshop, Illustrator, 3ds Max, Lumion</dd></div><div><dt>AI tools</dt><dd>Claude, ChatGPT, Gemini and Nano Banana, Seedance, Kling, Veo, Runway, Leonardo</dd></div><div><dt>Languages</dt><dd>Persian, English</dd></div></dl></div></section>
+<section class="band sage" id="pdf"><div class="in pdf"><a href="pdf/Sina-Khani-Portfolio.pdf" target="_blank" rel="noopener" aria-label="Open the portfolio PDF"><img src="img/pdf-cover.jpg" width="1200" height="675" loading="lazy" alt="Cover of the portfolio PDF"></a>
+<div class="info"><h2>Portfolio as a PDF</h2><p>17 pages of stills with links to the films, easy to save or send to a colleague.</p><p><a class="btn" href="pdf/Sina-Khani-Portfolio.pdf" download>Download portfolio (PDF, 9.8 MB)</a></p><p>For my CV, rates or samples close to your project, <a href="mailto:studioseenart@gmail.com">send me an email</a>.</p></div></div></section>
 </main>
 <footer class="band" id="contact"><div class="in"><h2>Have a project in mind?</h2><p>Send the idea, script, footage or plans you have, and the date you need it.</p>
 <div class="mail"><b id="addr">studioseenart@gmail.com</b><button class="btn" id="copy">Copy email</button><a href="https://www.linkedin.com/in/sina7khani">LinkedIn</a></div></div></footer>
